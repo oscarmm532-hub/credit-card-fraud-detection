@@ -11,7 +11,7 @@ flowchart LR
 ```
 
 ## Model Evaluation Output
-![Credit Card Fraud Detection Evaluation](<img width="507" height="214" alt="image" src="https://github.com/user-attachments/assets/f05e3df0-6d92-4676-abb9-9b80ac78ca98" />
+(<img width="507" height="214" alt="image" src="https://github.com/user-attachments/assets/f05e3df0-6d92-4676-abb9-9b80ac78ca98" />
 )
 
 ## Project Structure
