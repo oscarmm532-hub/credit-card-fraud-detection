@@ -11,7 +11,8 @@ flowchart LR
 ```
 
 ## Model Evaluation Output
-![Credit Card Fraud Detection Evaluation](fraud_evaluation_report.png)
+![Credit Card Fraud Detection Evaluation](<img width="507" height="214" alt="image" src="https://github.com/user-attachments/assets/f05e3df0-6d92-4676-abb9-9b80ac78ca98" />
+)
 
 ## Project Structure
 * `src/fraud_detection.py` — Simulates highly imbalanced transaction data, trains a cost-sensitive `RandomForestClassifier`, computes the Precision-Recall curve, finds the decision threshold that maximizes F1-Score, and generates the diagnostic report (`fraud_evaluation_report.png`).
